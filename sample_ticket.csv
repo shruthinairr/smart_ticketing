@@ -1,0 +1,714 @@
+ticket_id,title,description,category,theme,priority,status
+1000,Bug - Crash occurs on login,Please help – App crashes after login.,Bug,UX,Medium,Open
+1001,Bug - Login causes app to crash,"Hey IT, app crashes after login. Please fix this asap!",Bug,UX,High,Closed
+1002,Bug - App crashes after login,URGENT!! App crashes after login.,Bug,UX,Medium,In Progress
+1003,Bug - App crashes when user logs in,URGENT!! App crashes after login.,Bug,UX,High,Open
+1004,Bug - Crash occurs on login,Please help – App crashes after login.,Bug,UX,Medium,Open
+1005,Bug - App crashes after login,Can't work like this – App crashes after login.,Bug,UX,Medium,Open
+1006,Bug - App crashes when user logs in,URGENT!! App crashes after login.,Bug,UX,Low,Open
+1007,Bug - App crashes when user logs in,"I'm stuck, App crashes after login.",Bug,UX,Low,In Progress
+1008,Bug - App crashes after login,App crashes after login.,Bug,UX,Medium,Resolved
+1009,Bug - App crashes when user logs in,"Hey IT, app crashes after login. Please fix this asap!",Bug,UX,High,Open
+1010,Bug - Crash after user login,Please help – App crashes after login.,Bug,UX,Medium,Open
+1011,Bug - Crash occurs on login,URGENT!! App crashes after login.,Bug,UX,High,Open
+1012,Bug - Login causes app to crash,Can't work like this – App crashes after login.,Bug,UX,High,Resolved
+1013,Bug - App crashes after login,"Hey IT, app crashes after login. Please fix this asap!",Bug,UX,Low,In Progress
+1014,Bug - App crashes when user logs in,URGENT!! App crashes after login.,Bug,UX,Medium,Open
+1015,Bug - App crashes when user logs in,"Hey IT, app crashes after login. Please fix this asap!",Bug,UX,High,In Progress
+1016,Bug - Login causes app to crash,URGENT!! App crashes after login.,Bug,UX,High,Resolved
+1017,Bug - Crash occurs on login,Please help – App crashes after login.,Bug,UX,Low,Resolved
+1018,Bug - App crashes when user logs in,Please help – App crashes after login.,Bug,UX,Medium,Open
+1019,Bug - App crashes after login,URGENT!! App crashes after login.,Bug,UX,Low,Closed
+1020,Bug - Crash after user login,"Hey IT, app crashes after login. Please fix this asap!",Bug,UX,High,Open
+1021,Bug - Crash after user login,Please help – App crashes after login.,Bug,UX,Medium,Open
+1022,Bug - App crashes when user logs in,Can't work like this – App crashes after login.,Bug,UX,Low,Open
+1023,Bug - Crash occurs on login,"I'm stuck, App crashes after login.",Bug,UX,High,Closed
+1024,Bug - App crashes after login,Can't work like this – App crashes after login.,Bug,UX,Medium,Closed
+1025,Bug - App crashes after login,URGENT!! App crashes after login.,Bug,UX,High,Open
+1026,Bug - App crashes when user logs in,"Hey IT, app crashes after login. Please fix this asap!",Bug,UX,Medium,Closed
+1027,Bug - Login causes app to crash,App crashes after login.,Bug,UX,Medium,In Progress
+1028,Bug - Crash after user login,Please help – App crashes after login.,Bug,UX,Medium,In Progress
+1029,Bug - Crash after user login,URGENT!! App crashes after login.,Bug,UX,High,Open
+1030,Bug - App crashes after login,"I'm stuck, App crashes after login.",Bug,UX,High,Open
+1031,Bug - App crashes when user logs in,App crashes after login.,Bug,UX,Low,Open
+1032,Bug - App crashes when user logs in,"Hey IT, app crashes after login. Please fix this asap!",Bug,UX,Medium,Closed
+1033,Bug - Crash after user login,Please help – App crashes after login.,Bug,UX,High,In Progress
+1034,Bug - Crash occurs on login,Please help – App crashes after login.,Bug,UX,Low,In Progress
+1035,Bug - Crash after user login,URGENT!! App crashes after login.,Bug,UX,High,In Progress
+1036,Bug - Login causes app to crash,Can't work like this – App crashes after login.,Bug,UX,High,In Progress
+1037,Bug - App crashes when user logs in,"Hey IT, app crashes after login. Please fix this asap!",Bug,UX,High,Resolved
+1038,Bug - Login causes app to crash,URGENT!! App crashes after login.,Bug,UX,Low,Open
+1039,Outage - App not accessible,Please help – App is down for everyone.,Outage,Infra,Low,Resolved
+1040,Outage - Service outage affecting all users,URGENT!! App is down for everyone.,Outage,Infra,Medium,In Progress
+1041,Outage - App down for all users,"I'm stuck, App is down for everyone.",Outage,Infra,Medium,In Progress
+1042,Outage - App down for all users,Can't work like this – App is down for everyone.,Outage,Infra,Medium,Resolved
+1043,Outage - App down for all users,Can't work like this – App is down for everyone.,Outage,Infra,High,Open
+1044,Outage - App down for all users,App is down for everyone.,Outage,Infra,Medium,In Progress
+1045,Outage - Application unavailable,Please help – App is down for everyone.,Outage,Infra,High,In Progress
+1046,Outage - Application unavailable,Please help – App is down for everyone.,Outage,Infra,Low,Open
+1047,Outage - Application unavailable,"I'm stuck, App is down for everyone.",Outage,Infra,High,Open
+1048,Outage - Application is down,Can't work like this – App is down for everyone.,Outage,Infra,Medium,In Progress
+1049,Outage - Application unavailable,App is down for everyone.,Outage,Infra,Medium,Open
+1050,Outage - Application is down,URGENT!! App is down for everyone.,Outage,Infra,Medium,Open
+1051,Outage - App down for all users,Can't work like this – App is down for everyone.,Outage,Infra,High,Open
+1052,Outage - App not accessible,Can't work like this – App is down for everyone.,Outage,Infra,Medium,Open
+1053,Outage - App not accessible,Can't work like this – App is down for everyone.,Outage,Infra,Medium,Closed
+1054,Outage - Application unavailable,App is down for everyone.,Outage,Infra,Medium,In Progress
+1055,Outage - Service outage affecting all users,"I'm stuck, App is down for everyone.",Outage,Infra,Low,Open
+1056,Outage - App down for all users,Can't work like this – App is down for everyone.,Outage,Infra,Medium,Open
+1057,Outage - Service outage affecting all users,Can't work like this – App is down for everyone.,Outage,Infra,High,In Progress
+1058,Outage - App down for all users,Please help – App is down for everyone.,Outage,Infra,High,Closed
+1059,Outage - Application unavailable,"I'm stuck, App is down for everyone.",Outage,Infra,High,Closed
+1060,Outage - Application is down,Please help – App is down for everyone.,Outage,Infra,Low,In Progress
+1061,Outage - Service outage affecting all users,URGENT!! App is down for everyone.,Outage,Infra,Low,In Progress
+1062,Outage - Application unavailable,App is down for everyone.,Outage,Infra,High,Open
+1063,Outage - App down for all users,"Hey IT, app is down for everyone. Please fix this asap!",Outage,Infra,Low,Open
+1064,Outage - Application unavailable,Please help – App is down for everyone.,Outage,Infra,Medium,Open
+1065,Outage - Application is down,Can't work like this – App is down for everyone.,Outage,Infra,Medium,Open
+1066,Outage - Application is down,URGENT!! App is down for everyone.,Outage,Infra,Low,In Progress
+1067,Outage - Application is down,"I'm stuck, App is down for everyone.",Outage,Infra,Low,In Progress
+1068,Outage - App not accessible,"I'm stuck, App is down for everyone.",Outage,Infra,Medium,In Progress
+1069,Outage - Application unavailable,URGENT!! App is down for everyone.,Outage,Infra,Medium,In Progress
+1070,Outage - Application unavailable,URGENT!! App is down for everyone.,Outage,Infra,High,Closed
+1071,Outage - Application is down,"Hey IT, app is down for everyone. Please fix this asap!",Outage,Infra,Low,Closed
+1072,Outage - Application is down,"I'm stuck, App is down for everyone.",Outage,Infra,Medium,Open
+1073,Outage - App not accessible,App is down for everyone.,Outage,Infra,Low,Closed
+1074,Outage - Service outage affecting all users,"Hey IT, app is down for everyone. Please fix this asap!",Outage,Infra,High,In Progress
+1075,Query - Leave balance transfer question,URGENT!! Can I carry over my leaves to next year?,Query,HR,Medium,In Progress
+1076,Query - Carry over leaves to next year,Please help – Can I carry over my leaves to next year?,Query,HR,Low,Resolved
+1077,Query - Question about leave carryover,Can't work like this – Can I carry over my leaves to next year?,Query,HR,High,In Progress
+1078,Query - Leave carryover policy,"I'm stuck, Can I carry over my leaves to next year?",Query,HR,High,Open
+1079,Query - Leave carryover policy,URGENT!! Can I carry over my leaves to next year?,Query,HR,High,Closed
+1080,Query - Carry over leaves to next year,Can I carry over my leaves to next year?,Query,HR,High,Closed
+1081,Query - Leave balance transfer question,Please help – Can I carry over my leaves to next year?,Query,HR,Medium,In Progress
+1082,Query - Leave policy clarification,Please help – Can I carry over my leaves to next year?,Query,HR,High,In Progress
+1083,Query - Leave policy clarification,Please help – Can I carry over my leaves to next year?,Query,HR,Low,Open
+1084,Query - Leave balance transfer question,Can I carry over my leaves to next year?,Query,HR,High,Open
+1085,Query - Leave balance transfer question,Please help – Can I carry over my leaves to next year?,Query,HR,High,In Progress
+1086,Query - Leave balance transfer question,Can I carry over my leaves to next year?,Query,HR,High,Resolved
+1087,Query - Carry over leaves to next year,"Hey IT, can i carry over my leaves to next year? Please fix this asap!",Query,HR,Low,Open
+1088,Query - Leave balance transfer question,Can I carry over my leaves to next year?,Query,HR,High,Open
+1089,Query - Question about leave carryover,"Hey IT, can i carry over my leaves to next year? Please fix this asap!",Query,HR,Low,Open
+1090,Query - Carry over leaves to next year,URGENT!! Can I carry over my leaves to next year?,Query,HR,High,In Progress
+1091,Query - Leave policy clarification,Can I carry over my leaves to next year?,Query,HR,Medium,Closed
+1092,Query - Carry over leaves to next year,Can I carry over my leaves to next year?,Query,HR,Medium,Closed
+1093,Query - Carry over leaves to next year,Can't work like this – Can I carry over my leaves to next year?,Query,HR,Medium,In Progress
+1094,Query - Leave balance transfer question,"Hey IT, can i carry over my leaves to next year? Please fix this asap!",Query,HR,Low,Closed
+1095,Query - Leave balance transfer question,"I'm stuck, Can I carry over my leaves to next year?",Query,HR,Medium,Open
+1096,Query - Leave policy clarification,"Hey IT, can i carry over my leaves to next year? Please fix this asap!",Query,HR,Medium,Open
+1097,Query - Leave policy clarification,Can I carry over my leaves to next year?,Query,HR,Low,Open
+1098,Query - Carry over leaves to next year,"I'm stuck, Can I carry over my leaves to next year?",Query,HR,Medium,Open
+1099,Query - Leave policy clarification,Can't work like this – Can I carry over my leaves to next year?,Query,HR,Medium,Open
+1100,Query - Leave balance transfer question,URGENT!! Can I carry over my leaves to next year?,Query,HR,Low,In Progress
+1101,Query - Leave policy clarification,Can I carry over my leaves to next year?,Query,HR,High,Open
+1102,Query - Leave policy clarification,URGENT!! Can I carry over my leaves to next year?,Query,HR,High,Open
+1103,Query - Carry over leaves to next year,Please help – Can I carry over my leaves to next year?,Query,HR,Medium,In Progress
+1104,Query - Leave carryover policy,Can't work like this – Can I carry over my leaves to next year?,Query,HR,Low,Resolved
+1105,Query - Carry over leaves to next year,"Hey IT, can i carry over my leaves to next year? Please fix this asap!",Query,HR,Medium,Open
+1106,Request - Request for second display,"Hey IT, can i get a second monitor? Please fix this asap!",Request,Hardware,Low,Open
+1107,Request - Second monitor needed,Can't work like this – Can I get a second monitor?,Request,Hardware,Medium,In Progress
+1108,Request - Need extra monitor,Can't work like this – Can I get a second monitor?,Request,Hardware,Medium,In Progress
+1109,Request - Second monitor needed,Can I get a second monitor?,Request,Hardware,Low,In Progress
+1110,Request - Request for second display,Can I get a second monitor?,Request,Hardware,High,Open
+1111,Request - Need extra monitor,"I'm stuck, Can I get a second monitor?",Request,Hardware,Medium,In Progress
+1112,Request - Additional monitor request,URGENT!! Can I get a second monitor?,Request,Hardware,Medium,Resolved
+1113,Request - Additional monitor request,Can I get a second monitor?,Request,Hardware,High,Open
+1114,Request - Asking for additional monitor,Can I get a second monitor?,Request,Hardware,Medium,Resolved
+1115,Request - Asking for additional monitor,Can't work like this – Can I get a second monitor?,Request,Hardware,High,Open
+1116,Request - Asking for additional monitor,URGENT!! Can I get a second monitor?,Request,Hardware,Medium,Closed
+1117,Request - Asking for additional monitor,URGENT!! Can I get a second monitor?,Request,Hardware,Low,Open
+1118,Request - Request for second display,"I'm stuck, Can I get a second monitor?",Request,Hardware,Low,Open
+1119,Request - Asking for additional monitor,Can't work like this – Can I get a second monitor?,Request,Hardware,High,Open
+1120,Request - Second monitor needed,Can't work like this – Can I get a second monitor?,Request,Hardware,Low,Open
+1121,Request - Request for second display,URGENT!! Can I get a second monitor?,Request,Hardware,Low,Open
+1122,Request - Additional monitor request,"Hey IT, can i get a second monitor? Please fix this asap!",Request,Hardware,Low,Resolved
+1123,Request - Additional monitor request,"Hey IT, can i get a second monitor? Please fix this asap!",Request,Hardware,Medium,Open
+1124,Request - Request for second display,Can't work like this – Can I get a second monitor?,Request,Hardware,High,Resolved
+1125,Request - Additional monitor request,"I'm stuck, Can I get a second monitor?",Request,Hardware,Low,In Progress
+1126,Request - Request for second display,Can I get a second monitor?,Request,Hardware,High,In Progress
+1127,Request - Request for second display,Can I get a second monitor?,Request,Hardware,Low,Closed
+1128,Request - Second monitor needed,Can't work like this – Can I get a second monitor?,Request,Hardware,Low,Resolved
+1129,Request - Asking for additional monitor,Please help – Can I get a second monitor?,Request,Hardware,High,In Progress
+1130,Access - Unable to access database dashboard,Please help – Cannot access the DB dashboard.,Access,Infra,Low,In Progress
+1131,Access - Cannot access DB dashboard,"I'm stuck, Cannot access the DB dashboard.",Access,Infra,Medium,In Progress
+1132,Access - DB dashboard access issue,Can't work like this – Cannot access the DB dashboard.,Access,Infra,Low,Open
+1133,Access - DB dashboard access issue,Can't work like this – Cannot access the DB dashboard.,Access,Infra,Low,In Progress
+1134,Access - DB dashboard access issue,URGENT!! Cannot access the DB dashboard.,Access,Infra,Medium,In Progress
+1135,Access - Cannot access DB dashboard,Can't work like this – Cannot access the DB dashboard.,Access,Infra,Low,In Progress
+1136,Access - Unable to access database dashboard,Please help – Cannot access the DB dashboard.,Access,Infra,Low,Open
+1137,Access - Unable to access database dashboard,URGENT!! Cannot access the DB dashboard.,Access,Infra,Medium,Open
+1138,Access - Unable to access database dashboard,URGENT!! Cannot access the DB dashboard.,Access,Infra,Medium,In Progress
+1139,Access - Cannot access DB dashboard,"Hey IT, cannot access the db dashboard. Please fix this asap!",Access,Infra,High,Open
+1140,Access - Cannot access DB dashboard,"Hey IT, cannot access the db dashboard. Please fix this asap!",Access,Infra,Medium,Open
+1141,Access - DB dashboard access issue,Cannot access the DB dashboard.,Access,Infra,High,Closed
+1142,Access - DB dashboard access issue,"I'm stuck, Cannot access the DB dashboard.",Access,Infra,Medium,Closed
+1143,Access - Unable to access database dashboard,"I'm stuck, Cannot access the DB dashboard.",Access,Infra,High,Open
+1144,Access - DB dashboard access issue,Can't work like this – Cannot access the DB dashboard.,Access,Infra,High,Open
+1145,Access - Unable to access database dashboard,"I'm stuck, Cannot access the DB dashboard.",Access,Infra,High,Closed
+1146,Access - Cannot access DB dashboard,"Hey IT, cannot access the db dashboard. Please fix this asap!",Access,Infra,High,Resolved
+1147,Access - Unable to access database dashboard,Please help – Cannot access the DB dashboard.,Access,Infra,Low,In Progress
+1148,Access - Unable to access database dashboard,Please help – Cannot access the DB dashboard.,Access,Infra,High,Closed
+1149,Access - DB dashboard access issue,"I'm stuck, Cannot access the DB dashboard.",Access,Infra,Low,Open
+1150,Access - DB dashboard access issue,Cannot access the DB dashboard.,Access,Infra,Medium,In Progress
+1151,Access - Cannot access DB dashboard,URGENT!! Cannot access the DB dashboard.,Access,Infra,Medium,In Progress
+1152,Access - DB dashboard access issue,Can't work like this – Cannot access the DB dashboard.,Access,Infra,Low,Open
+1153,Access - Unable to access database dashboard,Can't work like this – Cannot access the DB dashboard.,Access,Infra,Medium,Open
+1154,Access - DB dashboard access issue,"I'm stuck, Cannot access the DB dashboard.",Access,Infra,High,Open
+1155,Access - DB dashboard access issue,Cannot access the DB dashboard.,Access,Infra,High,Open
+1156,Access - Cannot access DB dashboard,Please help – Cannot access the DB dashboard.,Access,Infra,Medium,In Progress
+1157,Access - DB dashboard access issue,"Hey IT, cannot access the db dashboard. Please fix this asap!",Access,Infra,High,In Progress
+1158,Access - Cannot access DB dashboard,Can't work like this – Cannot access the DB dashboard.,Access,Infra,High,Open
+1159,Access - DB dashboard access issue,"I'm stuck, Cannot access the DB dashboard.",Access,Infra,High,In Progress
+1160,Access - DB dashboard access issue,Please help – Cannot access the DB dashboard.,Access,Infra,Low,In Progress
+1161,Access - Unable to access database dashboard,Can't work like this – Cannot access the DB dashboard.,Access,Infra,Low,In Progress
+1162,Access - DB dashboard access issue,"Hey IT, cannot access the db dashboard. Please fix this asap!",Access,Infra,Low,Resolved
+1163,Access - DB dashboard access issue,Please help – Cannot access the DB dashboard.,Access,Infra,High,Open
+1164,Access - DB dashboard access issue,Please help – Cannot access the DB dashboard.,Access,Infra,Medium,In Progress
+1165,Access - Cannot access email,"Hey IT, email access is not working. Please fix this asap!",Access,Infra,Low,Open
+1166,Access - Email access problem,URGENT!! Email access is not working.,Access,Infra,High,Open
+1167,Access - Cannot access email,"I'm stuck, Email access is not working.",Access,Infra,Medium,Closed
+1168,Access - Email access problem,"I'm stuck, Email access is not working.",Access,Infra,Medium,Open
+1169,Access - Email access problem,"Hey IT, email access is not working. Please fix this asap!",Access,Infra,Low,In Progress
+1170,Access - Cannot access email,URGENT!! Email access is not working.,Access,Infra,High,Closed
+1171,Access - Email access problem,Email access is not working.,Access,Infra,Medium,Open
+1172,Access - Cannot access email,Can't work like this – Email access is not working.,Access,Infra,Medium,Resolved
+1173,Access - Email login failure,Email access is not working.,Access,Infra,Medium,In Progress
+1174,Access - Email access problem,Please help – Email access is not working.,Access,Infra,Medium,Open
+1175,Access - Email login failure,"I'm stuck, Email access is not working.",Access,Infra,Medium,Open
+1176,Access - Cannot access email,Please help – Email access is not working.,Access,Infra,Low,Closed
+1177,Access - Cannot access email,URGENT!! Email access is not working.,Access,Infra,Medium,Resolved
+1178,Access - Email login failure,URGENT!! Email access is not working.,Access,Infra,High,Open
+1179,Access - Email access problem,URGENT!! Email access is not working.,Access,Infra,High,Resolved
+1180,Access - Cannot access email,"I'm stuck, Email access is not working.",Access,Infra,High,Open
+1181,Access - Cannot access email,"Hey IT, email access is not working. Please fix this asap!",Access,Infra,Low,Open
+1182,Access - Cannot access email,Email access is not working.,Access,Infra,Low,Resolved
+1183,Access - Email login failure,"I'm stuck, Email access is not working.",Access,Infra,High,Closed
+1184,Access - Cannot access email,Email access is not working.,Access,Infra,Medium,Closed
+1185,Access - Cannot access email,Please help – Email access is not working.,Access,Infra,Low,In Progress
+1186,Access - Email login failure,URGENT!! Email access is not working.,Access,Infra,High,In Progress
+1187,Access - VPN access problem,"Hey IT, i can't connect to vpn. Please fix this asap!",Access,Infra,High,In Progress
+1188,Access - VPN connection failure,I can't connect to VPN.,Access,Infra,Low,Open
+1189,Access - VPN connection failure,"Hey IT, i can't connect to vpn. Please fix this asap!",Access,Infra,Low,Open
+1190,Access - VPN connection failure,URGENT!! I can't connect to VPN.,Access,Infra,Medium,In Progress
+1191,Access - VPN access problem,Can't work like this – I can't connect to VPN.,Access,Infra,Medium,Resolved
+1192,Access - VPN connection failure,URGENT!! I can't connect to VPN.,Access,Infra,High,In Progress
+1193,Access - VPN access problem,URGENT!! I can't connect to VPN.,Access,Infra,Medium,Closed
+1194,Access - VPN connection failure,"I'm stuck, I can't connect to VPN.",Access,Infra,Low,Resolved
+1195,Access - Unable to connect to VPN,URGENT!! I can't connect to VPN.,Access,Infra,Medium,Open
+1196,Access - VPN connection failure,Can't work like this – I can't connect to VPN.,Access,Infra,High,Open
+1197,Access - VPN access problem,"Hey IT, i can't connect to vpn. Please fix this asap!",Access,Infra,Medium,Open
+1198,Access - VPN connection failure,"Hey IT, i can't connect to vpn. Please fix this asap!",Access,Infra,Low,In Progress
+1199,Access - VPN access problem,"Hey IT, i can't connect to vpn. Please fix this asap!",Access,Infra,Medium,Closed
+1200,Access - Unable to connect to VPN,"Hey IT, i can't connect to vpn. Please fix this asap!",Access,Infra,High,Closed
+1201,Access - Unable to connect to VPN,Please help – I can't connect to VPN.,Access,Infra,High,Open
+1202,Access - Unable to connect to VPN,Can't work like this – I can't connect to VPN.,Access,Infra,High,In Progress
+1203,Access - VPN connection failure,URGENT!! I can't connect to VPN.,Access,Infra,Medium,Open
+1204,Access - VPN access problem,"I'm stuck, I can't connect to VPN.",Access,Infra,Medium,Open
+1205,Access - VPN access problem,"I'm stuck, I can't connect to VPN.",Access,Infra,Medium,In Progress
+1206,Access - VPN access problem,Please help – I can't connect to VPN.,Access,Infra,Low,Resolved
+1207,Access - VPN connection failure,"I'm stuck, I can't connect to VPN.",Access,Infra,Low,Open
+1208,Access - VPN access problem,I can't connect to VPN.,Access,Infra,Low,In Progress
+1209,Access - VPN access problem,Please help – I can't connect to VPN.,Access,Infra,Medium,Closed
+1210,Access - VPN connection failure,I can't connect to VPN.,Access,Infra,Low,Closed
+1211,Access - Cannot access shared drive,URGENT!! I lost access to shared drive.,Access,Infra,Medium,Closed
+1212,Access - Cannot access shared drive,Please help – I lost access to shared drive.,Access,Infra,Low,In Progress
+1213,Access - Shared drive access revoked,"I'm stuck, I lost access to shared drive.",Access,Infra,Low,In Progress
+1214,Access - Cannot access shared drive,I lost access to shared drive.,Access,Infra,Low,Closed
+1215,Access - Lost shared drive access,URGENT!! I lost access to shared drive.,Access,Infra,Low,Closed
+1216,Access - Cannot access shared drive,I lost access to shared drive.,Access,Infra,Low,Open
+1217,Access - Shared drive access revoked,Please help – I lost access to shared drive.,Access,Infra,Medium,Closed
+1218,Access - Lost shared drive access,"Hey IT, i lost access to shared drive. Please fix this asap!",Access,Infra,Medium,Open
+1219,Access - Lost shared drive access,Can't work like this – I lost access to shared drive.,Access,Infra,Medium,In Progress
+1220,Access - Cannot access shared drive,Please help – I lost access to shared drive.,Access,Infra,Low,In Progress
+1221,Access - Lost shared drive access,Please help – I lost access to shared drive.,Access,Infra,High,Closed
+1222,Access - Lost shared drive access,Please help – I lost access to shared drive.,Access,Infra,High,Open
+1223,Access - Shared drive access revoked,"I'm stuck, I lost access to shared drive.",Access,Infra,High,In Progress
+1224,Access - Shared drive access revoked,Please help – I lost access to shared drive.,Access,Infra,Medium,In Progress
+1225,Access - Cannot access shared drive,Can't work like this – I lost access to shared drive.,Access,Infra,Medium,Open
+1226,Access - Cannot access shared drive,"I'm stuck, I lost access to shared drive.",Access,Infra,High,Open
+1227,Access - Lost shared drive access,Please help – I lost access to shared drive.,Access,Infra,Low,Resolved
+1228,Access - Lost shared drive access,Can't work like this – I lost access to shared drive.,Access,Infra,Medium,In Progress
+1229,Access - Cannot access shared drive,URGENT!! I lost access to shared drive.,Access,Infra,Medium,In Progress
+1230,Access - Lost shared drive access,URGENT!! I lost access to shared drive.,Access,Infra,High,Closed
+1231,Access - Shared drive access revoked,URGENT!! I lost access to shared drive.,Access,Infra,High,Open
+1232,Access - Lost shared drive access,I lost access to shared drive.,Access,Infra,High,Closed
+1233,Access - Cannot access shared drive,Please help – I lost access to shared drive.,Access,Infra,High,In Progress
+1234,Access - Lost shared drive access,"Hey IT, i lost access to shared drive. Please fix this asap!",Access,Infra,High,Closed
+1235,Access - Lost shared drive access,Can't work like this – I lost access to shared drive.,Access,Infra,Medium,Resolved
+1236,Access - Shared drive access revoked,Can't work like this – I lost access to shared drive.,Access,Infra,Low,Open
+1237,Access - Lost shared drive access,URGENT!! I lost access to shared drive.,Access,Infra,Medium,Open
+1238,Access - Shared drive access revoked,"Hey IT, i lost access to shared drive. Please fix this asap!",Access,Infra,Medium,In Progress
+1239,Access - Shared drive access revoked,URGENT!! I lost access to shared drive.,Access,Infra,High,Open
+1240,Access - Cannot access shared drive,I lost access to shared drive.,Access,Infra,Low,Open
+1241,Access - Lost shared drive access,"Hey IT, i lost access to shared drive. Please fix this asap!",Access,Infra,Low,Closed
+1242,Access - Shared drive access revoked,Can't work like this – I lost access to shared drive.,Access,Infra,High,Closed
+1243,Access - Lost shared drive access,Can't work like this – I lost access to shared drive.,Access,Infra,Low,In Progress
+1244,Access - Cannot access shared drive,I lost access to shared drive.,Access,Infra,Medium,In Progress
+1245,Access - Lost shared drive access,Please help – I lost access to shared drive.,Access,Infra,Medium,Open
+1246,Access - Cannot access shared drive,URGENT!! I lost access to shared drive.,Access,Infra,Medium,In Progress
+1247,Access - Lost shared drive access,Can't work like this – I lost access to shared drive.,Access,Infra,Medium,In Progress
+1248,Access - Cannot access shared drive,Can't work like this – I lost access to shared drive.,Access,Infra,Medium,In Progress
+1249,Access - Lost shared drive access,Can't work like this – I lost access to shared drive.,Access,Infra,Medium,In Progress
+1250,Access - Cannot access shared drive,Please help – I lost access to shared drive.,Access,Infra,High,In Progress
+1251,Access - Lost shared drive access,I lost access to shared drive.,Access,Infra,Medium,Open
+1252,Access - Request Microsoft Visio access,Please help – I need access to Microsoft Visio.,Access,Software,Low,In Progress
+1253,Access - Microsoft Visio access request,Please help – I need access to Microsoft Visio.,Access,Software,Medium,In Progress
+1254,Access - Need Visio license,"I'm stuck, I need access to Microsoft Visio.",Access,Software,Low,In Progress
+1255,Access - Need Visio license,URGENT!! I need access to Microsoft Visio.,Access,Software,Low,In Progress
+1256,Access - Microsoft Visio access request,Can't work like this – I need access to Microsoft Visio.,Access,Software,Medium,Open
+1257,Access - Request Microsoft Visio access,"I'm stuck, I need access to Microsoft Visio.",Access,Software,High,Closed
+1258,Access - Need Visio license,URGENT!! I need access to Microsoft Visio.,Access,Software,Medium,In Progress
+1259,Access - Microsoft Visio access request,"I'm stuck, I need access to Microsoft Visio.",Access,Software,Low,In Progress
+1260,Access - Need Visio license,Can't work like this – I need access to Microsoft Visio.,Access,Software,Low,Open
+1261,Access - Microsoft Visio access request,Please help – I need access to Microsoft Visio.,Access,Software,Medium,In Progress
+1262,Access - Need Visio license,I need access to Microsoft Visio.,Access,Software,High,Resolved
+1263,Access - Microsoft Visio access request,"Hey IT, i need access to microsoft visio. Please fix this asap!",Access,Software,High,Open
+1264,Access - Microsoft Visio access request,Can't work like this – I need access to Microsoft Visio.,Access,Software,Low,Resolved
+1265,Access - Microsoft Visio access request,I need access to Microsoft Visio.,Access,Software,Low,In Progress
+1266,Access - Request Microsoft Visio access,I need access to Microsoft Visio.,Access,Software,High,In Progress
+1267,Access - Need Visio license,Please help – I need access to Microsoft Visio.,Access,Software,Medium,Closed
+1268,Access - Need Visio license,I need access to Microsoft Visio.,Access,Software,Low,In Progress
+1269,Access - Need Visio license,"I'm stuck, I need access to Microsoft Visio.",Access,Software,High,In Progress
+1270,Access - Request Microsoft Visio access,"Hey IT, i need access to microsoft visio. Please fix this asap!",Access,Software,High,Closed
+1271,Access - Request Microsoft Visio access,"I'm stuck, I need access to Microsoft Visio.",Access,Software,Medium,Open
+1272,Access - Need Visio license,Can't work like this – I need access to Microsoft Visio.,Access,Software,Low,In Progress
+1273,Access - Microsoft Visio access request,"I'm stuck, I need access to Microsoft Visio.",Access,Software,Low,Closed
+1274,Access - Request Microsoft Visio access,"I'm stuck, I need access to Microsoft Visio.",Access,Software,Medium,Closed
+1275,Access - Microsoft Visio access request,"Hey IT, i need access to microsoft visio. Please fix this asap!",Access,Software,Medium,In Progress
+1276,Bug - Server error when saving,URGENT!! I'm getting a 500 error when I save changes.,Bug,Backend,High,Open
+1277,Bug - Cannot save due to error 500,Please help – I'm getting a 500 error when I save changes.,Bug,Backend,High,In Progress
+1278,Bug - Cannot save due to error 500,Please help – I'm getting a 500 error when I save changes.,Bug,Backend,Medium,Closed
+1279,Bug - Cannot save due to error 500,"Hey IT, i'm getting a 500 error when i save changes. Please fix this asap!",Bug,Backend,Low,Closed
+1280,Bug - Error 500 encountered,I'm getting a 500 error when I save changes.,Bug,Backend,High,Resolved
+1281,Bug - Error 500 encountered,Please help – I'm getting a 500 error when I save changes.,Bug,Backend,Low,Open
+1282,Bug - 500 error on save,I'm getting a 500 error when I save changes.,Bug,Backend,Medium,Open
+1283,Bug - 500 error on save,Can't work like this – I'm getting a 500 error when I save changes.,Bug,Backend,High,In Progress
+1284,Bug - Error 500 encountered,"I'm stuck, I'm getting a 500 error when I save changes.",Bug,Backend,High,In Progress
+1285,Bug - Server error when saving,I'm getting a 500 error when I save changes.,Bug,Backend,Medium,Open
+1286,Bug - Cannot save due to error 500,I'm getting a 500 error when I save changes.,Bug,Backend,Low,In Progress
+1287,Bug - 500 error on save,Can't work like this – I'm getting a 500 error when I save changes.,Bug,Backend,Low,Open
+1288,Bug - Error 500 encountered,I'm getting a 500 error when I save changes.,Bug,Backend,High,Closed
+1289,Bug - Server error when saving,"Hey IT, i'm getting a 500 error when i save changes. Please fix this asap!",Bug,Backend,High,Closed
+1290,Bug - Server error when saving,Please help – I'm getting a 500 error when I save changes.,Bug,Backend,Medium,In Progress
+1291,Bug - Server error when saving,Can't work like this – I'm getting a 500 error when I save changes.,Bug,Backend,High,Closed
+1292,Bug - 500 error on save,"Hey IT, i'm getting a 500 error when i save changes. Please fix this asap!",Bug,Backend,High,Open
+1293,Bug - Cannot save due to error 500,"Hey IT, i'm getting a 500 error when i save changes. Please fix this asap!",Bug,Backend,High,Open
+1294,Bug - Cannot save due to error 500,"I'm stuck, I'm getting a 500 error when I save changes.",Bug,Backend,High,In Progress
+1295,Bug - 500 error on save,Please help – I'm getting a 500 error when I save changes.,Bug,Backend,Low,Open
+1296,Bug - 500 error on save,URGENT!! I'm getting a 500 error when I save changes.,Bug,Backend,Medium,In Progress
+1297,Bug - Cannot save due to error 500,Can't work like this – I'm getting a 500 error when I save changes.,Bug,Backend,Low,Resolved
+1298,Bug - Cannot save due to error 500,"I'm stuck, I'm getting a 500 error when I save changes.",Bug,Backend,High,Closed
+1299,Bug - Server error when saving,URGENT!! I'm getting a 500 error when I save changes.,Bug,Backend,High,Open
+1300,Bug - 500 error on save,"Hey IT, i'm getting a 500 error when i save changes. Please fix this asap!",Bug,Backend,Medium,Open
+1301,Bug - Server error when saving,Can't work like this – I'm getting a 500 error when I save changes.,Bug,Backend,Medium,Closed
+1302,Bug - 500 error on save,"I'm stuck, I'm getting a 500 error when I save changes.",Bug,Backend,High,Closed
+1303,Bug - Error 500 encountered,"I'm stuck, I'm getting a 500 error when I save changes.",Bug,Backend,Medium,Closed
+1304,Bug - Cannot save due to error 500,URGENT!! I'm getting a 500 error when I save changes.,Bug,Backend,Low,Open
+1305,Bug - Error 500 encountered,Please help – I'm getting a 500 error when I save changes.,Bug,Backend,High,In Progress
+1306,Bug - 500 error on save,"I'm stuck, I'm getting a 500 error when I save changes.",Bug,Backend,High,In Progress
+1307,Bug - Error 500 encountered,Please help – I'm getting a 500 error when I save changes.,Bug,Backend,Low,Open
+1308,Bug - Cannot save due to error 500,URGENT!! I'm getting a 500 error when I save changes.,Bug,Backend,Low,Closed
+1309,Bug - Error 500 encountered,URGENT!! I'm getting a 500 error when I save changes.,Bug,Backend,Medium,Closed
+1310,Bug - Error 500 encountered,"Hey IT, i'm getting a 500 error when i save changes. Please fix this asap!",Bug,Backend,High,Open
+1311,Bug - Cannot save due to error 500,I'm getting a 500 error when I save changes.,Bug,Backend,Low,In Progress
+1312,Bug - 500 error on save,URGENT!! I'm getting a 500 error when I save changes.,Bug,Backend,Medium,Resolved
+1313,Bug - 500 error on save,"Hey IT, i'm getting a 500 error when i save changes. Please fix this asap!",Bug,Backend,Low,Open
+1314,Bug - Server error when saving,"Hey IT, i'm getting a 500 error when i save changes. Please fix this asap!",Bug,Backend,Medium,Closed
+1315,Bug - Cannot save due to error 500,"I'm stuck, I'm getting a 500 error when I save changes.",Bug,Backend,High,Open
+1316,Outage - No internet on floor 5,Can't work like this – Internet is down in 5th floor.,Outage,Infra,Medium,In Progress
+1317,Outage - No internet on floor 5,URGENT!! Internet is down in 5th floor.,Outage,Infra,Low,Closed
+1318,Outage - No internet on floor 5,"Hey IT, internet is down in 5th floor. Please fix this asap!",Outage,Infra,High,Open
+1319,Outage - No internet on floor 5,Internet is down in 5th floor.,Outage,Infra,Low,Open
+1320,Outage - No internet on floor 5,URGENT!! Internet is down in 5th floor.,Outage,Infra,High,Open
+1321,Outage - 5th floor connectivity issues,"Hey IT, internet is down in 5th floor. Please fix this asap!",Outage,Infra,Low,Open
+1322,Outage - No internet on floor 5,Can't work like this – Internet is down in 5th floor.,Outage,Infra,Low,Open
+1323,Outage - 5th floor connectivity issues,"I'm stuck, Internet is down in 5th floor.",Outage,Infra,High,Resolved
+1324,Outage - Network outage 5th floor,URGENT!! Internet is down in 5th floor.,Outage,Infra,High,Open
+1325,Outage - 5th floor connectivity issues,"Hey IT, internet is down in 5th floor. Please fix this asap!",Outage,Infra,High,In Progress
+1326,Outage - 5th floor connectivity issues,"I'm stuck, Internet is down in 5th floor.",Outage,Infra,High,In Progress
+1327,Outage - 5th floor connectivity issues,Can't work like this – Internet is down in 5th floor.,Outage,Infra,Low,Open
+1328,Outage - Internet down on 5th floor,"I'm stuck, Internet is down in 5th floor.",Outage,Infra,High,Resolved
+1329,Outage - 5th floor connectivity issues,Please help – Internet is down in 5th floor.,Outage,Infra,Low,In Progress
+1330,Outage - No internet on floor 5,Can't work like this – Internet is down in 5th floor.,Outage,Infra,Medium,Open
+1331,Outage - Network outage 5th floor,"I'm stuck, Internet is down in 5th floor.",Outage,Infra,Low,Closed
+1332,Outage - Internet down on 5th floor,Can't work like this – Internet is down in 5th floor.,Outage,Infra,Low,In Progress
+1333,Outage - Network outage 5th floor,URGENT!! Internet is down in 5th floor.,Outage,Infra,High,Open
+1334,Outage - Network outage 5th floor,"I'm stuck, Internet is down in 5th floor.",Outage,Infra,Low,Open
+1335,Outage - Internet down on 5th floor,Please help – Internet is down in 5th floor.,Outage,Infra,High,Open
+1336,Outage - Internet down on 5th floor,Internet is down in 5th floor.,Outage,Infra,High,Closed
+1337,Outage - 5th floor connectivity issues,"Hey IT, internet is down in 5th floor. Please fix this asap!",Outage,Infra,Medium,In Progress
+1338,Outage - Internet down on 5th floor,"I'm stuck, Internet is down in 5th floor.",Outage,Infra,Low,Open
+1339,Outage - Internet down on 5th floor,Can't work like this – Internet is down in 5th floor.,Outage,Infra,Medium,Open
+1340,Outage - Internet down on 5th floor,URGENT!! Internet is down in 5th floor.,Outage,Infra,Medium,Closed
+1341,Outage - No internet on floor 5,"Hey IT, internet is down in 5th floor. Please fix this asap!",Outage,Infra,Low,Open
+1342,Outage - Network outage 5th floor,"Hey IT, internet is down in 5th floor. Please fix this asap!",Outage,Infra,High,Closed
+1343,Outage - 5th floor connectivity issues,URGENT!! Internet is down in 5th floor.,Outage,Infra,Low,Closed
+1344,Outage - 5th floor connectivity issues,Please help – Internet is down in 5th floor.,Outage,Infra,Medium,Closed
+1345,Outage - 5th floor connectivity issues,"I'm stuck, Internet is down in 5th floor.",Outage,Infra,High,Resolved
+1346,Outage - Network outage 5th floor,Internet is down in 5th floor.,Outage,Infra,Low,Open
+1347,Query - WFH policy update,"I'm stuck, Is there a WFH policy update?",Query,HR,Medium,Closed
+1348,Query - WFH policy update,Is there a WFH policy update?,Query,HR,Low,Open
+1349,Query - Work from home policy question,URGENT!! Is there a WFH policy update?,Query,HR,Medium,Closed
+1350,Query - Work from home policy question,"I'm stuck, Is there a WFH policy update?",Query,HR,Low,Open
+1351,Query - WFH policy update,"Hey IT, is there a wfh policy update? Please fix this asap!",Query,HR,Low,Resolved
+1352,Query - Remote work policy clarification,URGENT!! Is there a WFH policy update?,Query,HR,High,Open
+1353,Query - Remote work policy clarification,"I'm stuck, Is there a WFH policy update?",Query,HR,Low,Open
+1354,Query - Remote work policy clarification,URGENT!! Is there a WFH policy update?,Query,HR,Low,Closed
+1355,Query - WFH policy update,"I'm stuck, Is there a WFH policy update?",Query,HR,Medium,Open
+1356,Query - Remote work policy clarification,Is there a WFH policy update?,Query,HR,Low,Closed
+1357,Query - WFH policy update,Please help – Is there a WFH policy update?,Query,HR,Low,In Progress
+1358,Query - Work from home policy question,Please help – Is there a WFH policy update?,Query,HR,Medium,Open
+1359,Query - WFH policy update,Can't work like this – Is there a WFH policy update?,Query,HR,High,Resolved
+1360,Query - Work from home policy question,"Hey IT, is there a wfh policy update? Please fix this asap!",Query,HR,Low,In Progress
+1361,Query - Remote work policy clarification,"I'm stuck, Is there a WFH policy update?",Query,HR,High,Closed
+1362,Query - Remote work policy clarification,"I'm stuck, Is there a WFH policy update?",Query,HR,Medium,Resolved
+1363,Query - WFH policy update,"I'm stuck, Is there a WFH policy update?",Query,HR,Medium,Open
+1364,Query - Remote work policy clarification,Is there a WFH policy update?,Query,HR,Low,In Progress
+1365,Query - WFH policy update,"I'm stuck, Is there a WFH policy update?",Query,HR,Medium,Open
+1366,Query - WFH policy update,"I'm stuck, Is there a WFH policy update?",Query,HR,Low,Closed
+1367,Query - Work from home policy question,"Hey IT, is there a wfh policy update? Please fix this asap!",Query,HR,Medium,In Progress
+1368,Query - WFH policy update,"I'm stuck, Is there a WFH policy update?",Query,HR,Medium,In Progress
+1369,Query - WFH policy update,Can't work like this – Is there a WFH policy update?,Query,HR,Low,In Progress
+1370,Query - Remote work policy clarification,Is there a WFH policy update?,Query,HR,High,Resolved
+1371,Query - Work from home policy question,Can't work like this – Is there a WFH policy update?,Query,HR,Medium,In Progress
+1372,Query - Work from home policy question,"Hey IT, is there a wfh policy update? Please fix this asap!",Query,HR,Medium,Closed
+1373,Query - Work from home policy question,Can't work like this – Is there a WFH policy update?,Query,HR,Medium,Open
+1374,Query - Work from home policy question,URGENT!! Is there a WFH policy update?,Query,HR,Low,Open
+1375,Query - Remote work policy clarification,Please help – Is there a WFH policy update?,Query,HR,Medium,In Progress
+1376,Query - Remote work policy clarification,Is there a WFH policy update?,Query,HR,Medium,Closed
+1377,Query - Remote work policy clarification,Is there a WFH policy update?,Query,HR,Low,Open
+1378,Query - WFH policy update,URGENT!! Is there a WFH policy update?,Query,HR,Medium,Open
+1379,Query - Remote work policy clarification,Please help – Is there a WFH policy update?,Query,HR,Medium,Open
+1380,Query - Remote work policy clarification,Can't work like this – Is there a WFH policy update?,Query,HR,Low,Open
+1381,Query - Remote work policy clarification,"Hey IT, is there a wfh policy update? Please fix this asap!",Query,HR,Low,In Progress
+1382,Query - Remote work policy clarification,"I'm stuck, Is there a WFH policy update?",Query,HR,Low,Resolved
+1383,Query - Remote work policy clarification,Can't work like this – Is there a WFH policy update?,Query,HR,Medium,In Progress
+1384,Query - WFH policy update,URGENT!! Is there a WFH policy update?,Query,HR,Low,Open
+1385,Query - Work from home policy question,"Hey IT, is there a wfh policy update? Please fix this asap!",Query,HR,Low,Open
+1386,Query - Work from home policy question,Please help – Is there a WFH policy update?,Query,HR,Low,In Progress
+1387,Query - WFH policy update,"Hey IT, is there a wfh policy update? Please fix this asap!",Query,HR,High,Closed
+1388,Bug - Login form not responding,Login form is broken.,Bug,Frontend,High,In Progress
+1389,Bug - Login form not responding,Please help – Login form is broken.,Bug,Frontend,High,Open
+1390,Bug - Login form not responding,"I'm stuck, Login form is broken.",Bug,Frontend,High,In Progress
+1391,"Bug - Cannot login, form broken",Please help – Login form is broken.,Bug,Frontend,Medium,Resolved
+1392,Bug - Login page malfunctioning,"I'm stuck, Login form is broken.",Bug,Frontend,High,Open
+1393,"Bug - Cannot login, form broken",Can't work like this – Login form is broken.,Bug,Frontend,Low,Open
+1394,"Bug - Cannot login, form broken","Hey IT, login form is broken. Please fix this asap!",Bug,Frontend,Medium,Open
+1395,Bug - Login form not responding,Login form is broken.,Bug,Frontend,High,Closed
+1396,"Bug - Cannot login, form broken",Please help – Login form is broken.,Bug,Frontend,Low,Open
+1397,Bug - Login form broken,Please help – Login form is broken.,Bug,Frontend,High,In Progress
+1398,Bug - Login form broken,"Hey IT, login form is broken. Please fix this asap!",Bug,Frontend,Medium,In Progress
+1399,Bug - Login form not responding,Can't work like this – Login form is broken.,Bug,Frontend,High,Closed
+1400,"Bug - Cannot login, form broken",Please help – Login form is broken.,Bug,Frontend,High,In Progress
+1401,"Bug - Cannot login, form broken","Hey IT, login form is broken. Please fix this asap!",Bug,Frontend,Medium,In Progress
+1402,Bug - Login form broken,Please help – Login form is broken.,Bug,Frontend,Medium,In Progress
+1403,"Bug - Cannot login, form broken",Please help – Login form is broken.,Bug,Frontend,High,Open
+1404,Bug - Login form not responding,"I'm stuck, Login form is broken.",Bug,Frontend,High,In Progress
+1405,Bug - Login page malfunctioning,Please help – Login form is broken.,Bug,Frontend,Low,In Progress
+1406,Bug - Login page malfunctioning,Can't work like this – Login form is broken.,Bug,Frontend,High,In Progress
+1407,Bug - Login form broken,Login form is broken.,Bug,Frontend,Low,Resolved
+1408,"Bug - Cannot login, form broken",Please help – Login form is broken.,Bug,Frontend,Low,Open
+1409,Bug - Login page malfunctioning,Please help – Login form is broken.,Bug,Frontend,Medium,In Progress
+1410,Bug - Login form not responding,URGENT!! Login form is broken.,Bug,Frontend,Medium,Resolved
+1411,"Bug - Cannot login, form broken",URGENT!! Login form is broken.,Bug,Frontend,Medium,Open
+1412,Bug - Login form not responding,Please help – Login form is broken.,Bug,Frontend,High,In Progress
+1413,Bug - Login page malfunctioning,URGENT!! Login form is broken.,Bug,Frontend,Low,Open
+1414,Bug - Login form broken,"Hey IT, login form is broken. Please fix this asap!",Bug,Frontend,Low,Open
+1415,Bug - Login form not responding,Login form is broken.,Bug,Frontend,High,Open
+1416,Bug - Login form not responding,Can't work like this – Login form is broken.,Bug,Frontend,High,Closed
+1417,"Bug - Cannot login, form broken",Please help – Login form is broken.,Bug,Frontend,Medium,In Progress
+1418,"Bug - Cannot login, form broken",URGENT!! Login form is broken.,Bug,Frontend,Medium,Closed
+1419,"Bug - Cannot login, form broken","I'm stuck, Login form is broken.",Bug,Frontend,Medium,Open
+1420,"Bug - Cannot login, form broken",Can't work like this – Login form is broken.,Bug,Frontend,Low,Open
+1421,Bug - Login page malfunctioning,"Hey IT, login form is broken. Please fix this asap!",Bug,Frontend,Low,In Progress
+1422,"Bug - Cannot login, form broken","I'm stuck, Login form is broken.",Bug,Frontend,Low,In Progress
+1423,"Bug - Cannot login, form broken",Can't work like this – Login form is broken.,Bug,Frontend,Medium,Closed
+1424,Bug - Login form broken,"I'm stuck, Login form is broken.",Bug,Frontend,Low,Open
+1425,Bug - Login form not responding,"I'm stuck, Login form is broken.",Bug,Frontend,Medium,In Progress
+1426,Bug - Login form broken,Can't work like this – Login form is broken.,Bug,Frontend,Low,Closed
+1427,Bug - Login page malfunctioning,"I'm stuck, Login form is broken.",Bug,Frontend,High,Open
+1428,Bug - Login page malfunctioning,"Hey IT, login form is broken. Please fix this asap!",Bug,Frontend,Low,Resolved
+1429,Bug - Login page malfunctioning,Can't work like this – Login form is broken.,Bug,Frontend,Medium,Open
+1430,Request - Need a new keyboard,"I'm stuck, Need a new keyboard.",Request,Hardware,Medium,Resolved
+1431,Request - New keyboard request,"I'm stuck, Need a new keyboard.",Request,Hardware,Medium,In Progress
+1432,Request - Keyboard replacement needed,"Hey IT, need a new keyboard. Please fix this asap!",Request,Hardware,High,Resolved
+1433,Request - New keyboard request,Please help – Need a new keyboard.,Request,Hardware,Medium,Open
+1434,Request - New keyboard request,"Hey IT, need a new keyboard. Please fix this asap!",Request,Hardware,Low,Closed
+1435,Request - Need a new keyboard,"Hey IT, need a new keyboard. Please fix this asap!",Request,Hardware,High,Closed
+1436,Request - New keyboard request,URGENT!! Need a new keyboard.,Request,Hardware,Medium,Open
+1437,Request - New keyboard request,Please help – Need a new keyboard.,Request,Hardware,Medium,In Progress
+1438,Request - Need a new keyboard,Can't work like this – Need a new keyboard.,Request,Hardware,Medium,Closed
+1439,Request - Need a new keyboard,"I'm stuck, Need a new keyboard.",Request,Hardware,Medium,In Progress
+1440,Request - Need a new keyboard,"Hey IT, need a new keyboard. Please fix this asap!",Request,Hardware,Low,In Progress
+1441,Request - Need a new keyboard,URGENT!! Need a new keyboard.,Request,Hardware,Medium,In Progress
+1442,Request - Keyboard replacement needed,"Hey IT, need a new keyboard. Please fix this asap!",Request,Hardware,Medium,Open
+1443,Request - Keyboard replacement needed,Please help – Need a new keyboard.,Request,Hardware,Medium,In Progress
+1444,Request - Keyboard replacement needed,URGENT!! Need a new keyboard.,Request,Hardware,Low,Open
+1445,Request - Need a new keyboard,Need a new keyboard.,Request,Hardware,Low,Open
+1446,Request - Keyboard replacement needed,"Hey IT, need a new keyboard. Please fix this asap!",Request,Hardware,Low,Open
+1447,Request - New keyboard request,"Hey IT, need a new keyboard. Please fix this asap!",Request,Hardware,High,Open
+1448,Request - Keyboard replacement needed,"I'm stuck, Need a new keyboard.",Request,Hardware,Medium,Open
+1449,Request - Need a new keyboard,URGENT!! Need a new keyboard.,Request,Hardware,Medium,Open
+1450,Request - Keyboard replacement needed,URGENT!! Need a new keyboard.,Request,Hardware,High,In Progress
+1451,Request - New keyboard request,"I'm stuck, Need a new keyboard.",Request,Hardware,Medium,In Progress
+1452,Request - Keyboard replacement needed,"I'm stuck, Need a new keyboard.",Request,Hardware,Medium,Resolved
+1453,Request - New keyboard request,Can't work like this – Need a new keyboard.,Request,Hardware,Medium,Open
+1454,Request - New keyboard request,Can't work like this – Need a new keyboard.,Request,Hardware,Medium,Open
+1455,Request - Need a new keyboard,Please help – Need a new keyboard.,Request,Hardware,Medium,In Progress
+1456,Request - Need a new keyboard,Can't work like this – Need a new keyboard.,Request,Hardware,High,In Progress
+1457,Request - Keyboard replacement needed,"I'm stuck, Need a new keyboard.",Request,Hardware,Medium,In Progress
+1458,Request - Keyboard replacement needed,"Hey IT, need a new keyboard. Please fix this asap!",Request,Hardware,Medium,Open
+1459,Request - Need a new keyboard,"I'm stuck, Need a new keyboard.",Request,Hardware,High,In Progress
+1460,Request - New keyboard request,Can't work like this – Need a new keyboard.,Request,Hardware,Medium,Open
+1461,Request - Need a new keyboard,"I'm stuck, Need a new keyboard.",Request,Hardware,Medium,Open
+1462,Request - New keyboard request,URGENT!! Need a new keyboard.,Request,Hardware,Low,In Progress
+1463,Access - Need access to the new dashboard.,Need access to the new dashboard.,Access,Product,Medium,Closed
+1464,Access - Need access to the new dashboard.,"Hey IT, need access to the new dashboard. Please fix this asap!",Access,Product,Medium,Open
+1465,Access - Need access to the new dashboard.,"Hey IT, need access to the new dashboard. Please fix this asap!",Access,Product,High,In Progress
+1466,Access - Need access to the new dashboard.,Need access to the new dashboard.,Access,Product,Low,Open
+1467,Access - Need access to the new dashboard.,Need access to the new dashboard.,Access,Product,Low,In Progress
+1468,Access - Need access to the new dashboard.,Can't work like this – Need access to the new dashboard.,Access,Product,High,Open
+1469,Access - Need access to the new dashboard.,URGENT!! Need access to the new dashboard.,Access,Product,Medium,Open
+1470,Access - Need access to the new dashboard.,Please help – Need access to the new dashboard.,Access,Product,High,In Progress
+1471,Access - Need access to the new dashboard.,Please help – Need access to the new dashboard.,Access,Product,Low,Open
+1472,Access - Need access to the new dashboard.,"I'm stuck, Need access to the new dashboard.",Access,Product,High,Open
+1473,Access - Need access to the new dashboard.,URGENT!! Need access to the new dashboard.,Access,Product,Medium,Resolved
+1474,Access - Need access to the new dashboard.,Please help – Need access to the new dashboard.,Access,Product,Low,Open
+1475,Access - Need access to the new dashboard.,URGENT!! Need access to the new dashboard.,Access,Product,High,Open
+1476,Access - Need access to the new dashboard.,URGENT!! Need access to the new dashboard.,Access,Product,Medium,Closed
+1477,Access - Need access to the new dashboard.,URGENT!! Need access to the new dashboard.,Access,Product,Low,Open
+1478,Access - Need access to the new dashboard.,Please help – Need access to the new dashboard.,Access,Product,Low,Open
+1479,Access - Need access to the new dashboard.,"Hey IT, need access to the new dashboard. Please fix this asap!",Access,Product,High,Closed
+1480,Access - Need access to the new dashboard.,"I'm stuck, Need access to the new dashboard.",Access,Product,Low,Closed
+1481,Access - Need access to the new dashboard.,URGENT!! Need access to the new dashboard.,Access,Product,Medium,In Progress
+1482,Access - Need access to the new dashboard.,Please help – Need access to the new dashboard.,Access,Product,Low,Open
+1483,Access - Need access to the new dashboard.,Please help – Need access to the new dashboard.,Access,Product,Medium,In Progress
+1484,Access - Need access to the new dashboard.,Need access to the new dashboard.,Access,Product,High,Resolved
+1485,Access - Need access to the new dashboard.,Need access to the new dashboard.,Access,Product,Low,Closed
+1486,Access - Need access to the new dashboard.,Please help – Need access to the new dashboard.,Access,Product,High,Resolved
+1487,Request - Need Zoom on laptop,Please help – Please install Zoom on my laptop.,Request,Software,High,In Progress
+1488,Request - Software install: Zoom,"Hey IT, please install zoom on my laptop. Please fix this asap!",Request,Software,Low,Closed
+1489,Request - Zoom installation request,Please help – Please install Zoom on my laptop.,Request,Software,Medium,Resolved
+1490,Request - Software install: Zoom,"I'm stuck, Please install Zoom on my laptop.",Request,Software,High,Open
+1491,Request - Software install: Zoom,Can't work like this – Please install Zoom on my laptop.,Request,Software,Low,Open
+1492,Request - Software install: Zoom,Please install Zoom on my laptop.,Request,Software,Low,In Progress
+1493,Request - Zoom installation request,URGENT!! Please install Zoom on my laptop.,Request,Software,High,Closed
+1494,Request - Need Zoom on laptop,"I'm stuck, Please install Zoom on my laptop.",Request,Software,Medium,Closed
+1495,Request - Zoom installation request,URGENT!! Please install Zoom on my laptop.,Request,Software,Low,Open
+1496,Request - Zoom installation request,"I'm stuck, Please install Zoom on my laptop.",Request,Software,Medium,Closed
+1497,Request - Need Zoom on laptop,Can't work like this – Please install Zoom on my laptop.,Request,Software,High,In Progress
+1498,Request - Zoom installation request,"I'm stuck, Please install Zoom on my laptop.",Request,Software,High,In Progress
+1499,Request - Zoom installation request,"Hey IT, please install zoom on my laptop. Please fix this asap!",Request,Software,Low,Resolved
+1500,Request - Need Zoom on laptop,"Hey IT, please install zoom on my laptop. Please fix this asap!",Request,Software,Medium,Open
+1501,Request - Zoom installation request,"I'm stuck, Please install Zoom on my laptop.",Request,Software,Medium,In Progress
+1502,Request - Need Zoom on laptop,URGENT!! Please install Zoom on my laptop.,Request,Software,High,In Progress
+1503,Request - Need Zoom on laptop,"I'm stuck, Please install Zoom on my laptop.",Request,Software,Medium,Open
+1504,Request - Zoom installation request,"Hey IT, please install zoom on my laptop. Please fix this asap!",Request,Software,Medium,Resolved
+1505,Request - Software install: Zoom,Can't work like this – Please install Zoom on my laptop.,Request,Software,Medium,Closed
+1506,Request - Need Zoom on laptop,"Hey IT, please install zoom on my laptop. Please fix this asap!",Request,Software,High,In Progress
+1507,Request - Zoom installation request,URGENT!! Please install Zoom on my laptop.,Request,Software,High,In Progress
+1508,Request - Zoom installation request,"I'm stuck, Please install Zoom on my laptop.",Request,Software,High,Open
+1509,Request - Software install: Zoom,Can't work like this – Please install Zoom on my laptop.,Request,Software,High,Open
+1510,Request - Software install: Zoom,Please install Zoom on my laptop.,Request,Software,Medium,In Progress
+1511,Request - Software install: Zoom,Please help – Please install Zoom on my laptop.,Request,Software,High,Closed
+1512,Request - Need Zoom on laptop,Can't work like this – Please install Zoom on my laptop.,Request,Software,Medium,Closed
+1513,Request - Need Zoom on laptop,"Hey IT, please install zoom on my laptop. Please fix this asap!",Request,Software,High,In Progress
+1514,Request - Software install: Zoom,"I'm stuck, Please install Zoom on my laptop.",Request,Software,Medium,Open
+1515,Request - Zoom installation request,"Hey IT, please install zoom on my laptop. Please fix this asap!",Request,Software,Medium,In Progress
+1516,Request - Zoom installation request,URGENT!! Please install Zoom on my laptop.,Request,Software,Low,Open
+1517,Request - Zoom installation request,"I'm stuck, Please install Zoom on my laptop.",Request,Software,High,Open
+1518,Request - Software install: Zoom,Please help – Please install Zoom on my laptop.,Request,Software,High,Open
+1519,Request - Software install: Zoom,Can't work like this – Please install Zoom on my laptop.,Request,Software,Medium,In Progress
+1520,Request - Software install: Zoom,Can't work like this – Please install Zoom on my laptop.,Request,Software,Low,In Progress
+1521,Bug - Submit button not working.,URGENT!! Submit button not working.,Bug,Frontend,Medium,In Progress
+1522,Bug - Submit button not working.,URGENT!! Submit button not working.,Bug,Frontend,High,Open
+1523,Bug - Submit button not working.,Can't work like this – Submit button not working.,Bug,Frontend,Low,Open
+1524,Bug - Submit button not working.,Can't work like this – Submit button not working.,Bug,Frontend,Low,Closed
+1525,Bug - Submit button not working.,"Hey IT, submit button not working. Please fix this asap!",Bug,Frontend,High,In Progress
+1526,Bug - Submit button not working.,Can't work like this – Submit button not working.,Bug,Frontend,Low,Resolved
+1527,Bug - Submit button not working.,"I'm stuck, Submit button not working.",Bug,Frontend,Low,In Progress
+1528,Bug - Submit button not working.,Submit button not working.,Bug,Frontend,High,Open
+1529,Bug - Submit button not working.,Please help – Submit button not working.,Bug,Frontend,Low,Open
+1530,Bug - Submit button not working.,Please help – Submit button not working.,Bug,Frontend,High,Closed
+1531,Bug - Submit button not working.,"I'm stuck, Submit button not working.",Bug,Frontend,High,Open
+1532,Bug - Submit button not working.,"I'm stuck, Submit button not working.",Bug,Frontend,Medium,Open
+1533,Bug - Submit button not working.,Please help – Submit button not working.,Bug,Frontend,High,In Progress
+1534,Bug - Submit button not working.,Submit button not working.,Bug,Frontend,Medium,In Progress
+1535,Bug - Submit button not working.,Can't work like this – Submit button not working.,Bug,Frontend,Low,Resolved
+1536,Bug - Submit button not working.,Submit button not working.,Bug,Frontend,Low,Open
+1537,Bug - Submit button not working.,"I'm stuck, Submit button not working.",Bug,Frontend,Medium,Open
+1538,Bug - Submit button not working.,Can't work like this – Submit button not working.,Bug,Frontend,Low,Resolved
+1539,Bug - Submit button not working.,Submit button not working.,Bug,Frontend,Medium,Open
+1540,Bug - Submit button not working.,Please help – Submit button not working.,Bug,Frontend,Medium,In Progress
+1541,Bug - Submit button not working.,Can't work like this – Submit button not working.,Bug,Frontend,High,Open
+1542,Bug - Submit button not working.,Can't work like this – Submit button not working.,Bug,Frontend,High,Open
+1543,Bug - Submit button not working.,"I'm stuck, Submit button not working.",Bug,Frontend,High,Open
+1544,Bug - Submit button not working.,Please help – Submit button not working.,Bug,Frontend,Low,Open
+1545,Bug - Submit button not working.,Can't work like this – Submit button not working.,Bug,Frontend,High,In Progress
+1546,Bug - Submit button not working.,Please help – Submit button not working.,Bug,Frontend,Medium,Open
+1547,Bug - Submit button not working.,Please help – Submit button not working.,Bug,Frontend,Medium,Closed
+1548,Bug - Submit button not working.,"Hey IT, submit button not working. Please fix this asap!",Bug,Frontend,High,Open
+1549,Outage - System performance is very slow today.,System performance is very slow today.,Outage,Infra,High,Open
+1550,Outage - System performance is very slow today.,"Hey IT, system performance is very slow today. Please fix this asap!",Outage,Infra,Low,Open
+1551,Outage - System performance is very slow today.,"I'm stuck, System performance is very slow today.",Outage,Infra,High,Open
+1552,Outage - System performance is very slow today.,"I'm stuck, System performance is very slow today.",Outage,Infra,Low,In Progress
+1553,Outage - System performance is very slow today.,"Hey IT, system performance is very slow today. Please fix this asap!",Outage,Infra,Low,Closed
+1554,Outage - System performance is very slow today.,Please help – System performance is very slow today.,Outage,Infra,Medium,Open
+1555,Outage - System performance is very slow today.,Can't work like this – System performance is very slow today.,Outage,Infra,Medium,Closed
+1556,Outage - System performance is very slow today.,Can't work like this – System performance is very slow today.,Outage,Infra,High,Open
+1557,Outage - System performance is very slow today.,"Hey IT, system performance is very slow today. Please fix this asap!",Outage,Infra,High,Resolved
+1558,Outage - System performance is very slow today.,System performance is very slow today.,Outage,Infra,Low,Resolved
+1559,Outage - System performance is very slow today.,"Hey IT, system performance is very slow today. Please fix this asap!",Outage,Infra,Low,In Progress
+1560,Outage - System performance is very slow today.,URGENT!! System performance is very slow today.,Outage,Infra,High,In Progress
+1561,Outage - System performance is very slow today.,System performance is very slow today.,Outage,Infra,Medium,Open
+1562,Outage - System performance is very slow today.,URGENT!! System performance is very slow today.,Outage,Infra,Medium,Closed
+1563,Outage - System performance is very slow today.,Please help – System performance is very slow today.,Outage,Infra,Medium,Open
+1564,Outage - System performance is very slow today.,Please help – System performance is very slow today.,Outage,Infra,Medium,Open
+1565,Outage - System performance is very slow today.,Can't work like this – System performance is very slow today.,Outage,Infra,High,Closed
+1566,Outage - System performance is very slow today.,Can't work like this – System performance is very slow today.,Outage,Infra,Medium,Open
+1567,Outage - System performance is very slow today.,Please help – System performance is very slow today.,Outage,Infra,High,In Progress
+1568,Outage - System performance is very slow today.,Can't work like this – System performance is very slow today.,Outage,Infra,High,Resolved
+1569,Outage - System performance is very slow today.,URGENT!! System performance is very slow today.,Outage,Infra,High,Resolved
+1570,Outage - System performance is very slow today.,System performance is very slow today.,Outage,Infra,High,Open
+1571,Outage - System performance is very slow today.,URGENT!! System performance is very slow today.,Outage,Infra,High,Open
+1572,Outage - System performance is very slow today.,"Hey IT, system performance is very slow today. Please fix this asap!",Outage,Infra,High,Open
+1573,Outage - System performance is very slow today.,"I'm stuck, System performance is very slow today.",Outage,Infra,Low,Open
+1574,Outage - System performance is very slow today.,System performance is very slow today.,Outage,Infra,Medium,Open
+1575,Outage - System performance is very slow today.,"Hey IT, system performance is very slow today. Please fix this asap!",Outage,Infra,Medium,Open
+1576,Outage - System performance is very slow today.,"I'm stuck, System performance is very slow today.",Outage,Infra,Low,In Progress
+1577,Outage - System performance is very slow today.,"I'm stuck, System performance is very slow today.",Outage,Infra,Low,Open
+1578,Outage - System performance is very slow today.,Can't work like this – System performance is very slow today.,Outage,Infra,Low,Open
+1579,Outage - System performance is very slow today.,"Hey IT, system performance is very slow today. Please fix this asap!",Outage,Infra,Medium,In Progress
+1580,Outage - System performance is very slow today.,URGENT!! System performance is very slow today.,Outage,Infra,High,Open
+1581,Outage - System performance is very slow today.,Can't work like this – System performance is very slow today.,Outage,Infra,Medium,In Progress
+1582,Outage - System performance is very slow today.,Please help – System performance is very slow today.,Outage,Infra,Medium,Open
+1583,Outage - System performance is very slow today.,Can't work like this – System performance is very slow today.,Outage,Infra,Low,Open
+1584,Outage - System performance is very slow today.,"I'm stuck, System performance is very slow today.",Outage,Infra,High,Open
+1585,Outage - System performance is very slow today.,"I'm stuck, System performance is very slow today.",Outage,Infra,Medium,In Progress
+1586,Outage - System performance is very slow today.,URGENT!! System performance is very slow today.,Outage,Infra,Medium,In Progress
+1587,Outage - System performance is very slow today.,System performance is very slow today.,Outage,Infra,High,In Progress
+1588,Outage - System performance is very slow today.,Please help – System performance is very slow today.,Outage,Infra,Low,Open
+1589,Outage - System performance is very slow today.,System performance is very slow today.,Outage,Infra,Medium,Open
+1590,Outage - System performance is very slow today.,URGENT!! System performance is very slow today.,Outage,Infra,Low,In Progress
+1591,Outage - System performance is very slow today.,System performance is very slow today.,Outage,Infra,Medium,Open
+1592,Query - Yearly holidays info,"Hey IT, what are the official holidays this year? Please fix this asap!",Query,HR,High,In Progress
+1593,Query - Holiday calendar 2025,Can't work like this – What are the official holidays this year?,Query,HR,High,In Progress
+1594,Query - Holiday calendar 2025,URGENT!! What are the official holidays this year?,Query,HR,Medium,Open
+1595,Query - Official holidays for the year,"I'm stuck, What are the official holidays this year?",Query,HR,High,Resolved
+1596,Query - Yearly holidays info,"Hey IT, what are the official holidays this year? Please fix this asap!",Query,HR,Low,Open
+1597,Query - Yearly holidays info,Please help – What are the official holidays this year?,Query,HR,High,Resolved
+1598,Query - Holiday calendar 2025,What are the official holidays this year?,Query,HR,High,Open
+1599,Query - Official holidays for the year,Can't work like this – What are the official holidays this year?,Query,HR,Low,In Progress
+1600,Query - Yearly holidays info,Please help – What are the official holidays this year?,Query,HR,High,Open
+1601,Query - Official holidays for the year,URGENT!! What are the official holidays this year?,Query,HR,High,In Progress
+1602,Query - Holiday calendar 2025,URGENT!! What are the official holidays this year?,Query,HR,Medium,Resolved
+1603,Query - Holiday calendar 2025,Can't work like this – What are the official holidays this year?,Query,HR,Low,Closed
+1604,Query - Yearly holidays info,"I'm stuck, What are the official holidays this year?",Query,HR,Low,Open
+1605,Query - Yearly holidays info,Can't work like this – What are the official holidays this year?,Query,HR,Low,In Progress
+1606,Query - Official holidays for the year,What are the official holidays this year?,Query,HR,Medium,Open
+1607,Query - Holiday calendar 2025,What are the official holidays this year?,Query,HR,Medium,Closed
+1608,Query - Official holidays for the year,URGENT!! What are the official holidays this year?,Query,HR,Low,Resolved
+1609,Query - Official holidays for the year,What are the official holidays this year?,Query,HR,Low,Open
+1610,Query - Yearly holidays info,URGENT!! What are the official holidays this year?,Query,HR,Low,Open
+1611,Query - Holiday calendar 2025,Please help – What are the official holidays this year?,Query,HR,Low,In Progress
+1612,Query - Official holidays for the year,Please help – What are the official holidays this year?,Query,HR,High,Open
+1613,Query - Official holidays for the year,"I'm stuck, What are the official holidays this year?",Query,HR,High,Open
+1614,Query - Yearly holidays info,Please help – What are the official holidays this year?,Query,HR,Low,Closed
+1615,Query - Holiday calendar 2025,What are the official holidays this year?,Query,HR,High,Open
+1616,Query - Holiday calendar 2025,Please help – What are the official holidays this year?,Query,HR,Low,Open
+1617,Query - Official holidays for the year,What are the official holidays this year?,Query,HR,Low,Open
+1618,Query - Holiday calendar 2025,Please help – What are the official holidays this year?,Query,HR,Medium,In Progress
+1619,Query - Official holidays for the year,URGENT!! What are the official holidays this year?,Query,HR,High,Open
+1620,Query - Holiday calendar 2025,Please help – What are the official holidays this year?,Query,HR,High,Open
+1621,Query - Yearly holidays info,"Hey IT, what are the official holidays this year? Please fix this asap!",Query,HR,Medium,In Progress
+1622,Query - Official holidays for the year,URGENT!! What are the official holidays this year?,Query,HR,High,In Progress
+1623,Query - Yearly holidays info,Please help – What are the official holidays this year?,Query,HR,Medium,Open
+1624,Query - Official holidays for the year,"Hey IT, what are the official holidays this year? Please fix this asap!",Query,HR,High,In Progress
+1625,Query - Official holidays for the year,What are the official holidays this year?,Query,HR,Low,Open
+1626,Query - Holiday calendar 2025,What are the official holidays this year?,Query,HR,High,In Progress
+1627,Query - Yearly holidays info,"Hey IT, what are the official holidays this year? Please fix this asap!",Query,HR,High,In Progress
+1628,Query - Yearly holidays info,URGENT!! What are the official holidays this year?,Query,HR,Low,In Progress
+1629,Query - Holiday calendar 2025,"Hey IT, what are the official holidays this year? Please fix this asap!",Query,HR,Medium,Closed
+1630,Query - Holiday calendar 2025,URGENT!! What are the official holidays this year?,Query,HR,Low,Open
+1631,Query - Holiday calendar 2025,What are the official holidays this year?,Query,HR,High,In Progress
+1632,Query - Payslip access,Please help – Where can I check my payslips?,Query,HR,Low,In Progress
+1633,Query - Payslip portal question,Where can I check my payslips?,Query,HR,Low,Open
+1634,Query - How to view payslips,"Hey IT, where can i check my payslips? Please fix this asap!",Query,HR,High,Open
+1635,Query - Payslip portal question,"I'm stuck, Where can I check my payslips?",Query,HR,High,Open
+1636,Query - Payslip portal question,URGENT!! Where can I check my payslips?,Query,HR,Medium,Open
+1637,Query - Payslip portal question,Please help – Where can I check my payslips?,Query,HR,Low,Open
+1638,Query - Payslip access,Where can I check my payslips?,Query,HR,High,In Progress
+1639,Query - How to view payslips,URGENT!! Where can I check my payslips?,Query,HR,Medium,Open
+1640,Query - How to view payslips,"I'm stuck, Where can I check my payslips?",Query,HR,High,Open
+1641,Query - Payslip portal question,URGENT!! Where can I check my payslips?,Query,HR,Low,In Progress
+1642,Query - Payslip access,Can't work like this – Where can I check my payslips?,Query,HR,High,Resolved
+1643,Query - Payslip portal question,Where can I check my payslips?,Query,HR,High,Open
+1644,Query - How to view payslips,Where can I check my payslips?,Query,HR,High,In Progress
+1645,Query - How to view payslips,Can't work like this – Where can I check my payslips?,Query,HR,Low,Open
+1646,Query - How to view payslips,Can't work like this – Where can I check my payslips?,Query,HR,High,In Progress
+1647,Query - How to view payslips,"I'm stuck, Where can I check my payslips?",Query,HR,Medium,Resolved
+1648,Query - Payslip portal question,Can't work like this – Where can I check my payslips?,Query,HR,High,Resolved
+1649,Query - Payslip portal question,Please help – Where can I check my payslips?,Query,HR,Low,Open
+1650,Query - Payslip access,"Hey IT, where can i check my payslips? Please fix this asap!",Query,HR,High,Open
+1651,Query - How to view payslips,Can't work like this – Where can I check my payslips?,Query,HR,High,In Progress
+1652,Query - Payslip access,"I'm stuck, Where can I check my payslips?",Query,HR,Medium,In Progress
+1653,Query - How to view payslips,Can't work like this – Where can I check my payslips?,Query,HR,Medium,In Progress
+1654,Query - How to view payslips,"I'm stuck, Where can I check my payslips?",Query,HR,High,Closed
+1655,Query - How to view payslips,URGENT!! Where can I check my payslips?,Query,HR,High,Resolved
+1656,Query - How to view payslips,Please help – Where can I check my payslips?,Query,HR,Low,Open
+1657,Query - Payslip portal question,Please help – Where can I check my payslips?,Query,HR,Low,In Progress
+1658,Query - How to view payslips,"Hey IT, where can i check my payslips? Please fix this asap!",Query,HR,Low,Open
+1659,Query - Payslip portal question,Can't work like this – Where can I check my payslips?,Query,HR,High,In Progress
+1660,Query - Payslip access,"I'm stuck, Where can I check my payslips?",Query,HR,High,In Progress
+1661,Query - Payslip access,URGENT!! Where can I check my payslips?,Query,HR,High,Resolved
+1662,Query - How to view payslips,"Hey IT, where can i check my payslips? Please fix this asap!",Query,HR,High,In Progress
+1663,Query - How to view payslips,Can't work like this – Where can I check my payslips?,Query,HR,Medium,In Progress
+1664,Query - Payslip portal question,Can't work like this – Where can I check my payslips?,Query,HR,Medium,Open
+1665,Query - Payslip access,Please help – Where can I check my payslips?,Query,HR,High,Open
+1666,Query - Payslip access,Please help – Where can I check my payslips?,Query,HR,Low,Open
+1667,Query - How to view payslips,URGENT!! Where can I check my payslips?,Query,HR,High,Open
+1668,Query - Payslip portal question,Please help – Where can I check my payslips?,Query,HR,Low,Open
+1669,Query - How to view payslips,Can't work like this – Where can I check my payslips?,Query,HR,Medium,Resolved
+1670,Query - Payslip portal question,Where can I check my payslips?,Query,HR,High,Closed
+1671,Query - How to view payslips,URGENT!! Where can I check my payslips?,Query,HR,Low,Resolved
+1672,Query - How to view payslips,"I'm stuck, Where can I check my payslips?",Query,HR,Low,In Progress
+1673,Access - Reset password urgently,URGENT!! Need password reset urgently!,Access,Infra,Medium,Closed
+1674,Access - Password reset request,URGENT!! Need password reset urgently!,Access,Infra,Low,In Progress
+1675,Access - Reset password urgently,Please help – Need password reset urgently!,Access,Infra,High,Closed
+1676,Access - Reset password urgently,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,High,In Progress
+1677,Access - Urgent password reset needed,"I'm stuck, Need password reset urgently!",Access,Infra,High,Open
+1678,Access - Urgent password reset needed,URGENT!! Need password reset urgently!,Access,Infra,Low,Resolved
+1679,Access - Urgent password reset needed,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,Medium,In Progress
+1680,Access - Reset password urgently,Need password reset urgently!,Access,Infra,High,Open
+1681,Access - Urgent password reset needed,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,High,Open
+1682,Access - Password reset request,"I'm stuck, Need password reset urgently!",Access,Infra,Low,Open
+1683,Access - Urgent password reset needed,"I'm stuck, Need password reset urgently!",Access,Infra,Medium,Closed
+1684,Access - Reset password urgently,Please help – Need password reset urgently!,Access,Infra,Medium,Resolved
+1685,Access - Urgent password reset needed,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,Medium,Closed
+1686,Access - Password reset request,Please help – Need password reset urgently!,Access,Infra,Low,Open
+1687,Access - Reset password urgently,Need password reset urgently!,Access,Infra,Low,In Progress
+1688,Access - Password reset request,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,Medium,Closed
+1689,Access - Urgent password reset needed,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,Low,Closed
+1690,Access - Urgent password reset needed,Can't work like this – Need password reset urgently!,Access,Infra,Medium,Closed
+1691,Access - Reset password urgently,Please help – Need password reset urgently!,Access,Infra,High,Open
+1692,Access - Password reset request,Can't work like this – Need password reset urgently!,Access,Infra,Medium,Closed
+1693,Access - Password reset request,"I'm stuck, Need password reset urgently!",Access,Infra,High,In Progress
+1694,Access - Password reset request,URGENT!! Need password reset urgently!,Access,Infra,Low,Resolved
+1695,Access - Urgent password reset needed,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,Low,Closed
+1696,Access - Password reset request,"I'm stuck, Need password reset urgently!",Access,Infra,Medium,Open
+1697,Access - Reset password urgently,URGENT!! Need password reset urgently!,Access,Infra,Low,Resolved
+1698,Access - Urgent password reset needed,URGENT!! Need password reset urgently!,Access,Infra,Medium,Open
+1699,Access - Password reset request,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,Low,Closed
+1700,Access - Reset password urgently,URGENT!! Need password reset urgently!,Access,Infra,High,Open
+1701,Access - Password reset request,URGENT!! Need password reset urgently!,Access,Infra,Low,Closed
+1702,Access - Urgent password reset needed,Need password reset urgently!,Access,Infra,Low,In Progress
+1703,Access - Password reset request,Can't work like this – Need password reset urgently!,Access,Infra,Low,In Progress
+1704,Access - Password reset request,URGENT!! Need password reset urgently!,Access,Infra,Low,In Progress
+1705,Access - Reset password urgently,Please help – Need password reset urgently!,Access,Infra,High,Closed
+1706,Access - Password reset request,URGENT!! Need password reset urgently!,Access,Infra,Medium,Open
+1707,Access - Urgent password reset needed,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,High,Resolved
+1708,Access - Reset password urgently,Can't work like this – Need password reset urgently!,Access,Infra,Medium,Open
+1709,Access - Urgent password reset needed,Can't work like this – Need password reset urgently!,Access,Infra,High,In Progress
+1710,Access - Password reset request,URGENT!! Need password reset urgently!,Access,Infra,High,In Progress
+1711,Access - Reset password urgently,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,Low,In Progress
+1712,Access - Password reset request,"Hey IT, need password reset urgently! Please fix this asap!",Access,Infra,Medium,Open
